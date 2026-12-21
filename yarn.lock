@@ -1193,10 +1193,10 @@ ws@^8.18.1:
   resolved "https://registry.yarnpkg.com/ws/-/ws-8.21.3.tgz#660b4faddb6a3e575c86e078126919961f4de4fc"
   integrity sha512-201TZ/kPWxoPr/OKWjquZR1SWKXcvxdH+e1xrx89b3YbmzLMFCLfnaG1HFIgWzJOEWZ7MvpK++odZufgYR50Rw==
 
-zod-validation-error@^5.0.0:
-  version "5.0.0"
-  resolved "https://registry.yarnpkg.com/zod-validation-error/-/zod-validation-error-5.0.0.tgz#96db948070b7bfcb13bfec5134113e580f9eee38"
-  integrity sha512-hmk+pkyKq7Q71PiWVSDUc3VfpzpvcRHZ3QPw9yEMVvmtCekaMeOHnbr3WbxfrgEnQTv6haGP4cmv0Ojmihzsxw==
+zod-validation-error@^5.0.1:
+  version "5.0.1"
+  resolved "https://registry.yarnpkg.com/zod-validation-error/-/zod-validation-error-5.0.1.tgz#c441790a3ea138b2ca5fb896e6e855caca2da9c5"
+  integrity sha512-pYifbZ8p4ef3L7RR+oNNfSkw3kKk3PWu1rF58/VgB/X7Z1ZWXJB8oTKX87658tVZcJeO2NmS9YIWHVM4CPDa9w==
 
 zod@^4.6.7:
   version "4.6.7"
